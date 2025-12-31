@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portofoliu | Libra Top Design</title>
+  <meta name="description" content="Portofoliu lucrări Libra Top Design: copertine, capotine, marchize, închideri terase — București / Ilfov." />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Dacă ai deja astea în index, pune-le și aici -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+  <header class="header scrolled" id="header">
+    <div class="container header-inner">
+      <a class="brand brand-badge" href="index.html" aria-label="Acasă">
+        <picture>
+          <source srcset="assets/libra-logo-800.webp" type="image/webp">
+          <img class="brand-logo" src="assets/libra-logo-400.png" alt="Libra Top Design - Logo" />
+        </picture>
+      </a>
+
+      <div class="portfolio-top-actions">
+        <a class="btn btn-ghost btn-small" href="index.html#contact">
+          <i class="fa-solid fa-paper-plane"></i> Contact
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section portfolio-page" style="padding-top: 120px;">
+    <div class="container">
+      <header class="section-head">
+        <h1>Portofoliu</h1>
+        <p>Lucrări reale — selectează o categorie și apasă pe o imagine pentru detalii.</p>
+      </header>
+
+      <!-- Filters -->
+      <div class="portfolio-toolbar">
+        <div class="filters" id="filters"></div>
+
+        <div class="portfolio-meta">
+          <span class="chip" id="countChip"><i class="fa-regular fa-images"></i> 0</span>
+        </div>
+      </div>
+
+      <!-- Grid -->
+      <section class="portfolio-grid" id="portfolioGrid" aria-label="Galerie portofoliu"></section>
+    </div>
+  </main>
+
+  <!-- Lightbox / fullscreen -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Imagine portofoliu">
+    <div class="lightbox-backdrop" data-close="1"></div>
+
+
+
+    <div class="lightbox-content">
+<div class="lightbox-stage" id="lbStage">
+  <div class="lightbox-ui">
+    <button class="lb-btn" id="lbClose" aria-label="Închide"><i class="fa-solid fa-xmark"></i></button>
+    <button class="lb-btn" id="lbPrev" aria-label="Anterior"><i class="fa-solid fa-chevron-left"></i></button>
+    <button class="lb-btn" id="lbNext" aria-label="Următor"><i class="fa-solid fa-chevron-right"></i></button>
+  </div>
+
+  <img id="lbImage" alt="" draggable="false" />
+</div>
+
+
+      <aside class="lightbox-panel" id="lbPanel">
+        <div class="lb-category" id="lbCategory"></div>
+        <h2 class="lb-title" id="lbTitle"></h2>
+        <p class="lb-note" id="lbNote"></p>
+
+        <div class="lb-actions">
+          <button class="btn btn-ghost btn-small" id="lbZoomIn"><i class="fa-solid fa-magnifying-glass-plus"></i> Zoom</button>
+          <button class="btn btn-ghost btn-small" id="lbZoomOut"><i class="fa-solid fa-magnifying-glass-minus"></i> Minus</button>
+          <button class="btn btn-ghost btn-small" id="lbReset"><i class="fa-solid fa-rotate-left"></i> Reset</button>
+        </div>
+        <p class="muted lb-hint">Tip: scroll / pinch pentru zoom. Trage imaginea când e zoomată.</p>
+      </aside>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Libra Top Design. Toate drepturile rezervate.</p>
+      <div class="footer-links">
+        <a href="index.html#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Data (din fișierul tău) -->
+  <script src="portfolio-data.js"></script>
+
+  <!-- Base scripts (dacă vrei, îl poți include și pe script.js ca să îți seteze anul etc.) -->
+  <script src="script.js"></script>
+
+  <!-- Portfolio logic -->
+  <script src="portfolio.js"></script>
+</body>
+</html>
