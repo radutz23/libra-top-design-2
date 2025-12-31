@@ -39,6 +39,17 @@ a:hover {
     opacity: .9;
 }
 
+button{
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
 .container {
     width: min(var(--max), calc(100% - 32px));
     margin: 0 auto;
@@ -739,14 +750,38 @@ textarea:focus {
   cursor:pointer;
   font-weight: 650;
   box-shadow: 0 10px 18px rgba(0,0,0,.08);
+
+  /* 🔒 fix iOS / Safari */
+  color: var(--ink);
+  text-decoration: none;
+  -webkit-appearance: none;
+  appearance: none;
+  -webkit-tap-highlight-color: transparent;
 }
-.filter-btn i{ color: var(--accent); }
+
+.filter-btn i{
+  color: var(--accent);
+}
+
+/* active */
 .filter-btn.is-active{
   background: var(--accent);
-  color: white;
+  color: #fff;
   border-color: rgba(255,255,255,.12);
 }
-.filter-btn.is-active i{ color: white; }
+
+.filter-btn.is-active i{
+  color: #fff;
+}
+
+/* focus (accessibility) */
+.filter-btn:focus-visible{
+  outline: none;
+  box-shadow:
+    0 10px 18px rgba(0,0,0,.08),
+    0 0 0 4px rgba(40,85,112,.18);
+}
+
 
 .chip{
   display:inline-flex;
