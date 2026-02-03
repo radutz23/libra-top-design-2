@@ -15,7 +15,7 @@
             }, {
                 src: "https://res.cloudinary.com/dtsrijbf4/image/upload/v1767009318/IMG_0704_hjmjpm.jpg",
                 alt: "Waves",
-                category: "Capotine",
+                category: "Marchize",
                 title: "Ocean Waves",
                 note: "Windy day, long exposure feel."
             }, {
@@ -36,13 +36,7 @@
                 category: "Capotine",
                 title: "Ocean Waves",
                 note: "Windy day, long exposure feel."
-            }, {
-                src: "https://res.cloudinary.com/dtsrijbf4/image/upload/v1767009552/20201007_182032_ttvajq.jpg",
-                alt: "Mountain lake",
-                category: "Capotine",
-                title: "Mountain Lake",
-                note: "Shot near sunrise. Calm water + low fog."
-            }, {
+            },{
                 src: "https://res.cloudinary.com/dtsrijbf4/image/upload/v1767009552/2015-06-27_13.12.36_hohcme.jpg",
                 alt: "Forest path",
                 category: "Capotine",
@@ -54,12 +48,6 @@
                 category: "Capotine",
                 title: "Ocean Waves",
                 note: "Windy day, long exposure feel."
-            }, {
-                src: "https://res.cloudinary.com/dtsrijbf4/image/upload/v1767009548/Sophia_Bucuresti_4_kjpbuj.jpg",
-                alt: "Mountain lake",
-                category: "Capotine",
-                title: "Mountain Lake",
-                note: "Shot near sunrise. Calm water + low fog."
             }, {
                 src: "https://res.cloudinary.com/dtsrijbf4/image/upload/v1767009548/Sophia_Bucuresti_5_pvkhzk.jpg",
                 alt: "Forest path",
@@ -84,12 +72,6 @@
                 category: "Capotine",
                 title: "Forest Trail",
                 note: "Late afternoon light through trees."
-            }, {
-                src: "https://res.cloudinary.com/dtsrijbf4/image/upload/v1767009548/Sophia_Bucuresti_3_svzknl.jpg",
-                alt: "Waves",
-                category: "Capotine",
-                title: "Ocean Waves",
-                note: "Windy day, long exposure feel."
             }, {
                 src: "https://res.cloudinary.com/dtsrijbf4/image/upload/v1767009548/Sophia_Bucuresti_2_rdvp16.jpg",
                 alt: "Mountain lake",
@@ -126,25 +108,7 @@
                 category: "Capotine",
                 title: "Ocean Waves",
                 note: "Windy day, long exposure feel."
-            }, {
-                src: "https://res.cloudinary.com/dtsrijbf4/image/upload/v1767009542/IMG_3403_upfztr.jpg",
-                alt: "Waves",
-                category: "Capotine",
-                title: "Ocean Waves",
-                note: "Windy day, long exposure feel."
-            }, {
-                src: "https://res.cloudinary.com/dtsrijbf4/image/upload/v1767009542/IMG_0704_k9wi9p.jpg",
-                alt: "Waves",
-                category: "Capotine",
-                title: "Ocean Waves",
-                note: "Windy day, long exposure feel."
-            }, {
-                src: "https://res.cloudinary.com/dtsrijbf4/image/upload/v1767009542/IMG_20220603_143153329_HDR_t2sadc.jpg",
-                alt: "Waves",
-                category: "Capotine",
-                title: "Ocean Waves",
-                note: "Windy day, long exposure feel."
-            }, {
+            },{
                 src: "https://res.cloudinary.com/dtsrijbf4/image/upload/v1767009542/IMG_20220603_142944876_HDR_a7ygk6.jpg",
                 alt: "Waves",
                 category: "Capotine",
@@ -152,12 +116,6 @@
                 note: "Windy day, long exposure feel."
             }, {
                 src: "https://res.cloudinary.com/dtsrijbf4/image/upload/v1767009542/IMG_0119_gpbyuy.jpg",
-                alt: "Waves",
-                category: "Capotine",
-                title: "Ocean Waves",
-                note: "Windy day, long exposure feel."
-            }, {
-                src: "https://res.cloudinary.com/dtsrijbf4/image/upload/v1767009540/IMG_0118_wswso0.jpg",
                 alt: "Waves",
                 category: "Capotine",
                 title: "Ocean Waves",
@@ -243,24 +201,12 @@
                 category: "Copertine Fixe",
                 title: "Downtown",
                 note: "Street-level shot, handheld."
-            }, {
-                src: "https://res.cloudinary.com/dtsrijbf4/image/upload/v1767010247/IMG_20231222_160749935_BURST001_e3z8ky.jpg",
-                alt: "Copertine Fixe",
-                category: "Copertine Fixe",
-                title: "Downtown",
-                note: "Street-level shot, handheld."
             },
 
 
             // Marchize
             {
                 src: "https://res.cloudinary.com/dtsrijbf4/image/upload/v1767013711/IMG_2852_exavtk.jpg",
-                alt: "Desert",
-                category: "Marchize",
-                title: "Desert Road",
-                note: "Open road vibe — minimal + warm tones."
-            }, {
-                src: "https://res.cloudinary.com/dtsrijbf4/image/upload/v1767013726/Marchiza_3_litpak.jpg",
                 alt: "Desert",
                 category: "Marchize",
                 title: "Desert Road",
@@ -284,12 +230,6 @@
                 title: "Desert Road",
                 note: "Open road vibe — minimal + warm tones."
             }, {
-                src: "https://res.cloudinary.com/dtsrijbf4/image/upload/v1767013682/Bragadiru_5_lbwjeh.jpg",
-                alt: "Desert",
-                category: "Marchize",
-                title: "Desert Road",
-                note: "Open road vibe — minimal + warm tones."
-            }, {
                 src: "https://res.cloudinary.com/dtsrijbf4/image/upload/v1767013719/IMG_20240112_113249517_HDR_iurkol.jpg",
                 alt: "Desert",
                 category: "Marchize",
@@ -303,12 +243,6 @@
                 note: "Open road vibe — minimal + warm tones."
             }, {
                 src: "https://res.cloudinary.com/dtsrijbf4/image/upload/v1767013699/DSCF1836_nlb9fy.jpg",
-                alt: "Desert",
-                category: "Marchize",
-                title: "Desert Road",
-                note: "Open road vibe — minimal + warm tones."
-            }, {
-                src: "https://res.cloudinary.com/dtsrijbf4/image/upload/v1767013680/Betaco_3_f6a7jd.jpg",
                 alt: "Desert",
                 category: "Marchize",
                 title: "Desert Road",
@@ -400,13 +334,7 @@
                 category: "Copertine Retractabile",
                 title: "Good Dog",
                 note: "Portrait with soft background blur."
-            }, {
-                src: "https://res.cloudinary.com/dtsrijbf4/image/upload/v1767011700/P1030010_pdpjv3.jpg",
-                alt: "Dog portrait",
-                category: "Copertine Retractabile",
-                title: "Good Dog",
-                note: "Portrait with soft background blur."
-            }, {
+            },{
                 src: "https://res.cloudinary.com/dtsrijbf4/image/upload/v1767011699/IMG_20240805_143515394_HDR_aycjer.jpg",
                 alt: "Dog portrait",
                 category: "Copertine Retractabile",
@@ -564,12 +492,6 @@
                 note: "Portrait with soft background blur."
             }, {
                 src: "https://res.cloudinary.com/dtsrijbf4/image/upload/v1767011671/Fabrica_de_medicamente_-Bragadiru_1_l6tfd9.jpg",
-                alt: "Dog portrait",
-                category: "Copertine Retractabile",
-                title: "Good Dog",
-                note: "Portrait with soft background blur."
-            }, {
-                src: "https://res.cloudinary.com/dtsrijbf4/image/upload/v1767011670/DSCF4517_jxjcwy.jpg",
                 alt: "Dog portrait",
                 category: "Copertine Retractabile",
                 title: "Good Dog",
@@ -735,12 +657,6 @@
                 title: "Desert Road",
                 note: "Open road vibe — minimal + warm tones."
             }, {
-                src: "https://res.cloudinary.com/dtsrijbf4/image/upload/v1767014073/20210918_112213_masev6.jpg",
-                alt: "Desert",
-                category: "Inchideri Terase",
-                title: "Desert Road",
-                note: "Open road vibe — minimal + warm tones."
-            }, {
                 src: "https://res.cloudinary.com/dtsrijbf4/image/upload/v1767014107/20201104_113834_sdrizl.jpg",
                 alt: "Desert",
                 category: "Inchideri Terase",
@@ -766,12 +682,6 @@
                 note: "Open road vibe — minimal + warm tones."
             }, {
                 src: "https://res.cloudinary.com/dtsrijbf4/image/upload/v1767014079/20201112_130153_dd8sh0.jpg",
-                alt: "Desert",
-                category: "Inchideri Terase",
-                title: "Desert Road",
-                note: "Open road vibe — minimal + warm tones."
-            }, {
-                src: "https://res.cloudinary.com/dtsrijbf4/image/upload/v1767014040/20211022_152526_ejuegg.jpg",
                 alt: "Desert",
                 category: "Inchideri Terase",
                 title: "Desert Road",
@@ -842,13 +752,7 @@
                 category: "Inchideri Terase",
                 title: "Desert Road",
                 note: "Open road vibe — minimal + warm tones."
-            }, {
-                src: "https://res.cloudinary.com/dtsrijbf4/image/upload/v1767014058/IMG_20231013_140137317_HDR_y3jbnm.jpg",
-                alt: "Desert",
-                category: "Inchideri Terase",
-                title: "Desert Road",
-                note: "Open road vibe — minimal + warm tones."
-            }, {
+            },{
                 src: "https://res.cloudinary.com/dtsrijbf4/image/upload/v1767014133/IMG_20230901_133803524_vngunr.jpg",
                 alt: "Desert",
                 category: "Inchideri Terase",
